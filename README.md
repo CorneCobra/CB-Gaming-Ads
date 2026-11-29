@@ -4,4 +4,4 @@ Public on purpose: this repository holds only finished or ready-to-edit ad media
 
 | Folder | What |
 |---|---|
-| `t4/` | Ad T4 "Every car home" (Tulip Fields, level 131): `s0-intro` … `s7-outro`, 1080 × 1920, 30 fps, silent |
+| `t4/` | Ad T4 "Every car home" (Tulip Fields, level 131): `s0-intro` … `s7-outro` (1080 × 1920, 30 fps, silent) and `final/` (the finished ads with voice and sound, one per voice) |
