@@ -1,7 +1,8 @@
-# Traffiq ads: public media
+# CB Gaming Ads: public media
 
-Public on purpose: this repository holds only finished or ready-to-edit ad media for Traffiq (real gameplay clips, intro and outro backgrounds, exports), so Canva can import them by URL. No code, no secrets, nothing that is not meant to be seen. The source, the recipes and the decisions live in the private repository `CorneCobra/Traffiq`, folder `docs/marketing/`.
+Public on purpose: this repository holds only ad media for CB Gaming Labs' games (real gameplay clips, intro and outro backgrounds, finished ads), so Canva can import them by URL (`https://raw.githubusercontent.com/CorneCobra/CB-Gaming-Ads/<branch>/<game>/<ad>/<file>`). No code, no secrets, nothing that is not meant to be seen. The sources, recipes and decisions live in each game's private repository, folder `docs/marketing/`.
 
-| Folder | What |
-|---|---|
-| `t4/` | Ad T4 "Every car home" (Tulip Fields, level 131): `s0-intro` … `s7-outro` (1080 × 1920, 30 fps, silent) and `final/` (the finished ads with voice and sound, one per voice) |
+| Folder | Game | Ads |
+|---|---|---|
+| `traffiq/` | Traffiq (`CorneCobra/Traffiq`) | `t4/` "Every car home" v1, `t4v2/` v2 after the critic (shots + `final/`) |
+| `unloadport/` | UnloadPort: Harbour Puzzle (`CorneCobra/UnloadPort`) | none yet |
