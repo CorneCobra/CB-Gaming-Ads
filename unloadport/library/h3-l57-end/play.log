@@ -1,0 +1,21 @@
+level 57 ships 3 status play
+frame 0 of 600
+tap 1 frame 18
+tap 1 frame 42
+tap 3 frame 57
+frame 60 of 600
+tap 3 frame 91
+tap 3 frame 120
+frame 120 of 600
+tap 3 frame 149
+frame 180 of 600
+frame 240 of 600
+frame 300 of 600
+frame 360 of 600
+status won at frame 404
+frame 420 of 600
+frame 480 of 600
+done 525 frames
+taps sent 32 of 32
+sfx 22
+EXIT 0
