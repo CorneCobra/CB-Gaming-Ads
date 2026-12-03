@@ -1,0 +1,29 @@
+level 57 ships 3 status play
+frame 0 of 900
+tap 1 frame 18
+frame 60 of 900
+tap 1 frame 89
+tap 1 frame 117
+frame 120 of 900
+tap 2 frame 132
+tap 1 frame 147
+frame 180 of 900
+tap 2 frame 227
+frame 240 of 900
+tap 1 frame 297
+frame 300 of 900
+frame 360 of 900
+frame 420 of 900
+tap 1 frame 460
+frame 480 of 900
+tap 1 frame 489
+tap 2 frame 527
+frame 540 of 900
+frame 600 of 900
+status stuck at frame 655
+frame 660 of 900
+frame 720 of 900
+done 776 frames
+taps sent 10 of 10
+sfx 33
+EXIT 0
