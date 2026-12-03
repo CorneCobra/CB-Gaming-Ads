@@ -1,0 +1,47 @@
+level 77 ships 3 status play
+frame 0 of 1500
+tap 1 frame 18
+tap 1 frame 33
+frame 60 of 1500
+tap 1 frame 61
+tap 1 frame 90
+tap 3 frame 105
+frame 120 of 1500
+tap 3 frame 139
+tap 3 frame 168
+frame 180 of 1500
+tap 2 frame 183
+frame 240 of 1500
+tap 1 frame 286
+frame 300 of 1500
+tap 3 frame 301
+frame 360 of 1500
+frame 420 of 1500
+frame 480 of 1500
+tap 1 frame 498
+frame 540 of 1500
+tap 1 frame 547
+frame 600 of 1500
+tap 1 frame 633
+frame 660 of 1500
+tap 1 frame 690
+frame 720 of 1500
+frame 780 of 1500
+tap 1 frame 804
+tap 2 frame 819
+frame 840 of 1500
+frame 900 of 1500
+tap 2 frame 914
+tap 2 frame 942
+frame 960 of 1500
+tap 2 frame 971
+frame 1020 of 1500
+frame 1080 of 1500
+frame 1140 of 1500
+status won at frame 1165
+frame 1200 of 1500
+frame 1260 of 1500
+done 1286 frames
+taps sent 32 of 32
+sfx 72
+EXIT 0
