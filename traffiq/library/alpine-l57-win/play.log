@@ -1,0 +1,25 @@
+garages [
+  'Garage 1, 2 cars: red, blue.',
+  'Garage 2: a light green car with a trailer. Takes 2 places and 2 bays.',
+  'Garage 3: a red car with a trailer. Takes 2 places and 2 bays.',
+  'Garage 4, 2 cars: light green, blue.'
+]
+frame 0 of 840
+tap 2 at frame 15
+frame 60 of 840
+frame 120 of 840
+tap 4 at frame 141
+frame 180 of 840
+frame 240 of 840
+tap 1 at frame 273
+frame 300 of 840
+frame 360 of 840
+tap 3 at frame 363
+frame 420 of 840
+frame 480 of 840
+frame 540 of 840
+frame 600 of 840
+frame 660 of 840
+frame 720 of 840
+frame 780 of 840
+done 840

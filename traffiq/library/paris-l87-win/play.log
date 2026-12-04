@@ -1,0 +1,19 @@
+garages [
+  'Garage 1, 1 car: yellow.',
+  'Garage 2, 2 cars: taxi (fits any colour), dark green.',
+  'Garage 3, 2 cars: yellow, dark green.'
+]
+frame 0 of 600
+tap 3 at frame 15
+frame 60 of 600
+tap 1 at frame 63
+frame 120 of 600
+tap 2 at frame 147
+frame 180 of 600
+frame 240 of 600
+frame 300 of 600
+frame 360 of 600
+frame 420 of 600
+frame 480 of 600
+frame 540 of 600
+done 600
