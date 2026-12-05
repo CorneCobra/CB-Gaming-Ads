@@ -1,0 +1,48 @@
+level 33 ships 3 status play
+frame 0 of 1560
+tap 1 frame 18
+tap 2 frame 33
+frame 60 of 1560
+tap 2 frame 76
+tap 2 frame 102
+frame 120 of 1560
+tap 1 frame 180
+frame 180 of 1560
+frame 240 of 1560
+tap 2 frame 275
+frame 300 of 1560
+frame 360 of 1560
+tap 2 frame 373
+tap 2 frame 411
+frame 420 of 1560
+tap 2 frame 436
+tap 3 frame 451
+frame 480 of 1560
+tap 3 frame 507
+tap 2 frame 522
+frame 540 of 1560
+frame 600 of 1560
+tap 2 frame 616
+tap 1 frame 642
+frame 660 of 1560
+frame 720 of 1560
+tap 1 frame 752
+tap 2 frame 767
+frame 780 of 1560
+frame 840 of 1560
+tap 3 frame 848
+frame 900 of 1560
+tap 3 frame 918
+frame 960 of 1560
+tap 3 frame 969
+tap 3 frame 995
+frame 1020 of 1560
+frame 1080 of 1560
+frame 1140 of 1560
+frame 1200 of 1560
+status won at frame 1248
+frame 1260 of 1560
+frame 1320 of 1560
+done 1369 frames
+taps sent 20 of 20
+sfx 79
