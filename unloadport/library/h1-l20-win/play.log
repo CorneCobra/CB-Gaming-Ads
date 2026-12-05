@@ -1,0 +1,46 @@
+level 20 ships 4 status play
+frame 0 of 1800
+tap 1 frame 18
+frame 60 of 1800
+frame 120 of 1800
+tap 2 frame 144
+tap 4 frame 159
+frame 180 of 1800
+tap 3 frame 219
+frame 240 of 1800
+tap 4 frame 271
+tap p frame 286
+frame 300 of 1800
+tap 3 frame 305
+tap 1 frame 320
+frame 360 of 1800
+frame 420 of 1800
+tap 1 frame 460
+frame 480 of 1800
+frame 540 of 1800
+tap 1 frame 547
+tap 3 frame 562
+frame 600 of 1800
+frame 660 of 1800
+tap 3 frame 702
+frame 720 of 1800
+tap 3 frame 760
+frame 780 of 1800
+tap 3 frame 788
+tap 2 frame 803
+frame 840 of 1800
+frame 900 of 1800
+tap 2 frame 926
+tap 4 frame 941
+frame 960 of 1800
+tap 4 frame 967
+frame 1020 of 1800
+frame 1080 of 1800
+frame 1140 of 1800
+frame 1200 of 1800
+status won at frame 1204
+frame 1260 of 1800
+frame 1320 of 1800
+done 1325 frames
+taps sent 31 of 31
+sfx 70
