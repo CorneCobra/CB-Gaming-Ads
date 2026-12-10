@@ -1,0 +1,29 @@
+level 9 ships 3 status play
+frame 0 of 1020
+tap 3 frame 18
+tap 3 frame 38
+frame 60 of 1020
+tap 3 frame 64
+tap 2 frame 79
+frame 120 of 1020
+tap 1 frame 174
+frame 180 of 1020
+tap 3 frame 218
+frame 240 of 1020
+tap p frame 284
+frame 300 of 1020
+tap 1 frame 314
+frame 360 of 1020
+frame 420 of 1020
+frame 480 of 1020
+frame 540 of 1020
+frame 600 of 1020
+frame 660 of 1020
+frame 720 of 1020
+frame 780 of 1020
+status won at frame 805
+frame 840 of 1020
+frame 900 of 1020
+done 926 frames
+taps sent 19 of 19
+sfx 44

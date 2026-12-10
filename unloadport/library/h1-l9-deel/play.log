@@ -1,0 +1,28 @@
+level 9 ships 3 status play
+frame 0 of 600
+tap 1 frame 18
+tap 1 frame 36
+frame 60 of 600
+tap 1 frame 61
+tap 1 frame 113
+frame 120 of 600
+tap 1 frame 138
+frame 180 of 600
+tap 1 frame 229
+frame 240 of 600
+tap 1 frame 267
+tap 2 frame 282
+frame 300 of 600
+tap 2 frame 311
+tap 2 frame 337
+frame 360 of 600
+tap 2 frame 363
+tap 3 frame 388
+frame 420 of 600
+tap 3 frame 433
+tap 3 frame 459
+tap 2 frame 474
+frame 480 of 600
+frame 540 of 600
+taps sent 15 of 19
+sfx 44
