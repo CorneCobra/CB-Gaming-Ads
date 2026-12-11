@@ -1,0 +1,21 @@
+garages [
+  'Garage 1, 1 car: light green.',
+  'Garage 2, 2 cars: dark green, dark green.',
+  'Garage 3, 3 cars: red, light green, dark green.',
+  'Garage 4, 3 cars: light green, red, red.'
+]
+frame 0 of 570
+tap 4 at frame 15
+frame 60 of 570
+tap 3 at frame 87
+frame 120 of 570
+tap 2 at frame 159
+frame 180 of 570
+tap 1 at frame 231
+frame 240 of 570
+frame 300 of 570
+frame 360 of 570
+frame 420 of 570
+frame 480 of 570
+frame 540 of 570
+done 570
