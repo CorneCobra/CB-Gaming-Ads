@@ -1,0 +1,29 @@
+level 64 ships 3 status play
+frame 0 of 1350
+tap 3 frame 18
+frame 60 of 1350
+frame 120 of 1350
+frame 180 of 1350
+tap 1 frame 223
+frame 240 of 1350
+tap 2 frame 280
+frame 300 of 1350
+frame 360 of 1350
+frame 420 of 1350
+tap 3 frame 451
+frame 480 of 1350
+frame 540 of 1350
+tap 3 frame 580
+frame 600 of 1350
+tap 3 frame 638
+frame 660 of 1350
+frame 720 of 1350
+frame 780 of 1350
+frame 840 of 1350
+frame 900 of 1350
+status won at frame 922
+frame 960 of 1350
+frame 1020 of 1350
+done 1043 frames
+taps sent 26 of 26
+sfx 49

@@ -1,0 +1,11 @@
+level 64 ships 3 status play
+frame 0 of 360
+tap 1 frame 18
+frame 60 of 360
+frame 120 of 360
+frame 180 of 360
+status stuck at frame 224
+frame 240 of 360
+done 291 frames
+taps sent 21 of 21
+sfx 8
